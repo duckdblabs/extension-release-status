@@ -115,12 +115,14 @@ h2[title]{cursor:help;text-decoration:underline dotted var(--muted);text-underli
 .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--ink2);margin-bottom:6px}
 .legend i{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .legend i.sq{height:10px;width:10px;border-radius:3px}
+.legend i.sq.some{font-size:9px;font-weight:800;font-style:normal;line-height:10px;text-align:center;color:var(--brand-ink)}
 .row{display:grid;gap:16px;margin-bottom:16px}
 /* start, not stretch: a short By owner or Ready card keeps its own height next to a long queue */
 .r-queue{grid-template-columns:1.4fr 1fr;align-items:start}
 .stack{display:flex;flex-direction:column;gap:16px;min-width:0}
 .r-main{grid-template-columns:1.75fr 1fr}
 .r-two{grid-template-columns:1fr 1fr}
+.r-two>.card{display:flex;flex-direction:column}.r-two .chart{margin-top:auto}  /* the pair's plots share a baseline whatever their headers hold */
 .r-ci{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr) auto}  /* auto-placed, so a hidden availability card leaves no empty track beside the CI strip */
 #availCard:has(.ag) :is(.cardhead,.caption){width:0;min-width:100%}  /* the grid sizes the auto track (a one-line header held 240px open beside it); with no grid the text must */
 .queue{list-style:none;margin:0;padding:0;counter-reset:q}
