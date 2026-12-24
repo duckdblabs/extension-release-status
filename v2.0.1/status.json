@@ -1,0 +1,1815 @@
+{
+  "target_release_version": "v2.0.1",
+  "duckdb_release_branch": "v2.0-cyanoptera",
+  "extensions": [
+    {
+      "name": "avro",
+      "git_url": "https://github.com/duckdb/duckdb-avro",
+      "repo_path": "duckdb/duckdb-avro",
+      "cmake_filename": "avro.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 47718cfe96 + REMOVE 1 OF 2 PATCHES",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "4176191c961fe5c0763976b8b869e30ba0e93054",
+      "found_commit": "47718cfe96ebcf974db240a97d872d3472d6e056",
+      "target_branch": "main",
+      "has_patches": true,
+      "patches_to_remove": [
+        "0002-link-vcpkg-target-triplet-libs.patch"
+      ],
+      "patches_remaining": [
+        "0001-avro-c-skip-tp-for-clang-cl.patch"
+      ],
+      "patch_verdicts": [
+        [
+          "0001-avro-c-skip-tp-for-clang-cl.patch",
+          "needed",
+          "applies cleanly; edits files in the submodule third_party/avro-c"
+        ],
+        [
+          "0002-link-vcpkg-target-triplet-libs.patch",
+          "applied",
+          "reverses cleanly"
+        ]
+      ],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:4176191c96, found:47718cfe96)",
+      "commits_behind": 6,
+      "patch_failure_open": false
+    },
+    {
+      "name": "aws",
+      "git_url": "https://github.com/duckdb/duckdb-aws",
+      "repo_path": "duckdb/duckdb-aws",
+      "cmake_filename": "aws.cmake",
+      "external": false,
+      "action": "none",
+      "action_label": "NONE",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "ec414ba086b74c293582bd3b3d9d4786cf142a95",
+      "found_commit": "d1cb316af6bc8a9f7abf2acd1b2f3796b3134e0e",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:ec414ba086, found:d1cb316af6)",
+      "commits_behind": 67,
+      "patch_failure_open": false
+    },
+    {
+      "name": "azure",
+      "git_url": "https://github.com/duckdb/duckdb-azure",
+      "repo_path": "duckdb/duckdb-azure",
+      "cmake_filename": "azure.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 0b4654cbcc (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "88df5fbefd5314a7893c634cf208ed7c871c9953",
+      "found_commit": "0b4654cbcc016ad042f740d39c676c867c67f6b9",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:88df5fbefd, found:0b4654cbcc)",
+      "commits_behind": 3,
+      "patch_failure_open": false
+    },
+    {
+      "name": "delta",
+      "git_url": "https://github.com/duckdb/duckdb-delta",
+      "repo_path": "duckdb/duckdb-delta",
+      "cmake_filename": "delta.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO e65d81d3f6 (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "59af49c03c0f4a24ec31b7f1240e821dab2a7208",
+      "found_commit": "e65d81d3f675aebf1b63a075dbe08b21f7069742",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:59af49c03c, found:e65d81d3f6)",
+      "commits_behind": 1,
+      "patch_failure_open": false
+    },
+    {
+      "name": "ducklake",
+      "git_url": "https://github.com/duckdb/ducklake",
+      "repo_path": "duckdb/ducklake",
+      "cmake_filename": "ducklake.cmake",
+      "external": false,
+      "action": "skip",
+      "action_label": "TRACKED (handles its own versioning)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": "handles its own versioning",
+      "own_ci": "MainDistributionPipeline.yml",
+      "expected_commit": "08089b16dc8a18ce04abb6efd87e25cb4d64803a",
+      "found_commit": "a9241878e5bc99f24593750bf7a13370fdc62871",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": true,
+      "patches_to_remove": [
+        "0018-timestamptz-retype-test-load-icu.patch",
+        "0019-skip-sorted-flush-parallel-on-musl.patch",
+        "0021-compaction-twice-glob-windows-separators.patch",
+        "0022-add-files-tests-duckdb-data-path.patch",
+        "0023-skip-murmur3-small-numeric-types-on-windows.patch",
+        "0028-nested-schema-capability-error.patch",
+        "0029-ordered-copy-rotates-in-batch-writer.patch",
+        "0030-drop-macro-test-last-schema-name-resolution.patch",
+        "0031-table-changes-tests-load-icu.patch",
+        "0032-sqlite-locked-commit-without-sql-in-error.patch"
+      ],
+      "patches_remaining": [],
+      "patch_verdicts": [
+        [
+          "0018-timestamptz-retype-test-load-icu.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0019-skip-sorted-flush-parallel-on-musl.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0021-compaction-twice-glob-windows-separators.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0022-add-files-tests-duckdb-data-path.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0023-skip-murmur3-small-numeric-types-on-windows.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0028-nested-schema-capability-error.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0029-ordered-copy-rotates-in-batch-writer.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0030-drop-macro-test-last-schema-name-resolution.patch",
+          "applied",
+          "carried by duckdb at the extension's own submodule 8d78114e90, and no longer applies"
+        ],
+        [
+          "0031-table-changes-tests-load-icu.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0032-sqlite-locked-commit-without-sql-in-error.patch",
+          "applied",
+          "carried by duckdb at the extension's own submodule 8d78114e90, and no longer applies"
+        ]
+      ],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:08089b16dc, found:a9241878e5)",
+      "commits_behind": 11,
+      "patch_failure_open": false
+    },
+    {
+      "name": "encodings",
+      "git_url": "https://github.com/duckdb/duckdb-encodings",
+      "repo_path": "duckdb/duckdb-encodings",
+      "cmake_filename": "encodings.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 8d3f118fc8 (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "2d1447a890302d9dff23ac7c8119ddce53ee65ff",
+      "found_commit": "8d3f118fc87e712d00aee858387b56c41a0134b4",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:2d1447a890, found:8d3f118fc8)",
+      "commits_behind": 20,
+      "patch_failure_open": false
+    },
+    {
+      "name": "excel",
+      "git_url": "https://github.com/duckdb/duckdb-excel",
+      "repo_path": "duckdb/duckdb-excel",
+      "cmake_filename": "excel.cmake",
+      "external": false,
+      "action": "none",
+      "action_label": "NONE",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "81bb84b115b97cc4edec4827714cac80da0127e1",
+      "found_commit": "253b1666aeb59329d13f1e1ae4547a0d6111db8e",
+      "target_branch": "main",
+      "has_patches": true,
+      "patches_to_remove": [
+        "0001-link-vcpkg-target-triplet-libs.patch"
+      ],
+      "patches_remaining": [],
+      "patch_verdicts": [
+        [
+          "0001-link-vcpkg-target-triplet-libs.patch",
+          "applied",
+          "reverses cleanly"
+        ]
+      ],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:81bb84b115, found:253b1666ae)",
+      "commits_behind": 11,
+      "patch_failure_open": false
+    },
+    {
+      "name": "fts",
+      "git_url": "https://github.com/duckdb/duckdb-fts",
+      "repo_path": "duckdb/duckdb-fts",
+      "cmake_filename": "fts.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO ff957fed53 + REMOVE 4 OF 6 PATCHES",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "623ee80e0bd5a771347f7dd320915cc3ef2fb965",
+      "found_commit": "ff957fed534226c82deed958e86642b849ee44af",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": true,
+      "patches_to_remove": [
+        "0001-get-default-schema-optional.patch",
+        "0002-fts-indexing-includes.patch",
+        "0003-pragma-function-signature-options.patch",
+        "0005-autoload-json-before-creating-indexes-in-tests.patch"
+      ],
+      "patches_remaining": [
+        "0004-shorten-persistence-test-extension-dirs.patch",
+        "0006-skip-persistence-test-under-autoloading.patch"
+      ],
+      "patch_verdicts": [
+        [
+          "0001-get-default-schema-optional.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0002-fts-indexing-includes.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0003-pragma-function-signature-options.patch",
+          "applied",
+          "carried by duckdb at the extension's own submodule 8d78114e90, and no longer applies"
+        ],
+        [
+          "0004-shorten-persistence-test-extension-dirs.patch",
+          "needed",
+          "applies with fuzz"
+        ],
+        [
+          "0005-autoload-json-before-creating-indexes-in-tests.patch",
+          "applied",
+          "reverses cleanly"
+        ],
+        [
+          "0006-skip-persistence-test-under-autoloading.patch",
+          "needed",
+          "applies cleanly"
+        ]
+      ],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:623ee80e0b, found:ff957fed53)",
+      "commits_behind": 17,
+      "patch_failure_open": false
+    },
+    {
+      "name": "glue",
+      "git_url": "https://github.com/duckdb/duckdb-aws-glue",
+      "repo_path": "duckdb/duckdb-aws-glue",
+      "cmake_filename": "glue.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 38589f232b + REMOVE 0 OF 2 PATCHES",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "317342b6310341c9096c5e2e7601623ae3664b16",
+      "found_commit": "38589f232b4584e56558103d5d0787ccb9ab6442",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": true,
+      "patches_to_remove": [],
+      "patches_remaining": [
+        "0001-normalize-windows-path-separators.patch",
+        "0004-wasm-linked-libs.patch"
+      ],
+      "patch_verdicts": [
+        [
+          "0001-normalize-windows-path-separators.patch",
+          "needed",
+          "applies cleanly"
+        ],
+        [
+          "0004-wasm-linked-libs.patch",
+          "needed",
+          "applies with fuzz"
+        ]
+      ],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:317342b631, found:38589f232b)",
+      "commits_behind": 33,
+      "patch_failure_open": false
+    },
+    {
+      "name": "httpfs",
+      "git_url": "https://github.com/duckdb/duckdb-httpfs",
+      "repo_path": "duckdb/duckdb-httpfs",
+      "cmake_filename": "httpfs.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO f1b57a9843 + REMOVE 1 OF 1 PATCHES",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "f71cfdb4bff85b9e15b1f3b842d9aa395aff0167",
+      "found_commit": "f1b57a98430f16dc81d906456e57dd88f86611c7",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": true,
+      "patches_to_remove": [
+        "0009-add-http-patch-verb.patch"
+      ],
+      "patches_remaining": [],
+      "patch_verdicts": [
+        [
+          "0009-add-http-patch-verb.patch",
+          "applied",
+          "carried by duckdb at the extension's own submodule a4c9c37d9a, and no longer applies"
+        ]
+      ],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:f71cfdb4bf, found:f1b57a9843)",
+      "commits_behind": 26,
+      "patch_failure_open": false
+    },
+    {
+      "name": "iceberg",
+      "git_url": "https://github.com/duckdb/duckdb-iceberg",
+      "repo_path": "duckdb/duckdb-iceberg",
+      "cmake_filename": "iceberg.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO dee7c42adb (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "f979b5b28a044c49c38a26636ac01bc1f7047fa5",
+      "found_commit": "dee7c42adb940a3f83dc5d3f2758b6995361f9a1",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:f979b5b28a, found:dee7c42adb)",
+      "commits_behind": 380,
+      "patch_failure_open": false
+    },
+    {
+      "name": "inet",
+      "git_url": "https://github.com/duckdb/duckdb-inet",
+      "repo_path": "duckdb/duckdb-inet",
+      "cmake_filename": "inet.cmake",
+      "external": false,
+      "action": "hold",
+      "action_label": "HOLD AT fe7f60bb60 (rewritten on the C API; duckdb can't build or statically link it in tree)",
+      "held": "rewritten on the C API; duckdb can't build or statically link it in tree",
+      "held_any_tip": true,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "fe7f60bb60245197680fb07ecd1629a1dc3d91c8",
+      "found_commit": "ac0286a4742dd420d3fe5acf47a44ef991336f83",
+      "target_branch": "main",
+      "has_patches": true,
+      "patches_to_remove": [],
+      "patches_remaining": [
+        "0001-applied-patch-fix-patch.patch",
+        "0002-wrap-bind-input.patch",
+        "0003-fix-deprecated-to-unified-format.patch",
+        "0004-bound-expression-more-private-member-accessors.patch",
+        "0005-identifier-changes.patch",
+        "0006-ipaddress-cast-parameters-include.patch",
+        "0007-mark-inet-arithmetic-fallible.patch",
+        "0008-immutable-logical-type.patch"
+      ],
+      "patch_verdicts": [
+        [
+          "0001-applied-patch-fix-patch.patch",
+          "conflict",
+          "targets src/inet_functions.cpp, test/sql/test_inet_storage.test, test/sql/test_ipv6_inet_storage.test, which inet no longer has at ac0286a474"
+        ],
+        [
+          "0002-wrap-bind-input.patch",
+          "unevaluated",
+          "not reached, 0001-applied-patch-fix-patch.patch has to be resolved first"
+        ],
+        [
+          "0003-fix-deprecated-to-unified-format.patch",
+          "unevaluated",
+          "not reached, 0001-applied-patch-fix-patch.patch has to be resolved first"
+        ],
+        [
+          "0004-bound-expression-more-private-member-accessors.patch",
+          "unevaluated",
+          "not reached, 0001-applied-patch-fix-patch.patch has to be resolved first"
+        ],
+        [
+          "0005-identifier-changes.patch",
+          "unevaluated",
+          "not reached, 0001-applied-patch-fix-patch.patch has to be resolved first"
+        ],
+        [
+          "0006-ipaddress-cast-parameters-include.patch",
+          "unevaluated",
+          "not reached, 0001-applied-patch-fix-patch.patch has to be resolved first"
+        ],
+        [
+          "0007-mark-inet-arithmetic-fallible.patch",
+          "unevaluated",
+          "not reached, 0001-applied-patch-fix-patch.patch has to be resolved first"
+        ],
+        [
+          "0008-immutable-logical-type.patch",
+          "unevaluated",
+          "not reached, 0001-applied-patch-fix-patch.patch has to be resolved first"
+        ]
+      ],
+      "patches_blocked": true,
+      "patch_check_error": null,
+      "patch_conflict": {
+        "name": "0001-applied-patch-fix-patch.patch",
+        "detail": "targets src/inet_functions.cpp, test/sql/test_inet_storage.test, test/sql/test_ipv6_inet_storage.test, which inet no longer has at ac0286a474"
+      },
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:fe7f60bb60, found:ac0286a474)",
+      "commits_behind": 75,
+      "patch_failure_open": false
+    },
+    {
+      "name": "lance",
+      "git_url": "https://github.com/lance-format/lance-duckdb",
+      "repo_path": "lance-format/lance-duckdb",
+      "cmake_filename": "lance.cmake",
+      "external": true,
+      "action": "skip",
+      "action_label": "TRACKED (external team maintains, duckdb builds and serves)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": "external team maintains, duckdb builds and serves",
+      "own_ci": null,
+      "expected_commit": "86118537da79138e6ec5c7358f2384c7ae650ab0",
+      "found_commit": "161d3909030224868f20bfd94891336ee36291b6",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:86118537da, found:161d390903)",
+      "commits_behind": 221,
+      "patch_failure_open": false
+    },
+    {
+      "name": "legacy_parser",
+      "git_url": "https://github.com/duckdb/duckdb-legacy-parser",
+      "repo_path": "duckdb/duckdb-legacy-parser",
+      "cmake_filename": "legacy_parser.cmake",
+      "external": false,
+      "action": "none",
+      "action_label": "NONE",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "bcdf276132fe3a09afcc707c1cdff39096989404",
+      "found_commit": "193e1f24ef3ee60fb291a1907d1fee004e17646d",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:bcdf276132, found:193e1f24ef)",
+      "commits_behind": 13,
+      "patch_failure_open": false
+    },
+    {
+      "name": "mysql_scanner",
+      "git_url": "https://github.com/duckdb/duckdb-mysql",
+      "repo_path": "duckdb/duckdb-mysql",
+      "cmake_filename": "mysql_scanner.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO d10bd4cd7e (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "e04d8eef94c94e70c5d5663895610b1bb475d506",
+      "found_commit": "d10bd4cd7e6a8c6f1ffb2df67bf0a7f803d5aa88",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:e04d8eef94, found:d10bd4cd7e)",
+      "commits_behind": 15,
+      "patch_failure_open": false
+    },
+    {
+      "name": "odbc_scanner",
+      "git_url": "https://github.com/duckdb/odbc-scanner",
+      "repo_path": "duckdb/odbc-scanner",
+      "cmake_filename": "odbc_scanner.cmake",
+      "external": false,
+      "action": "skip",
+      "action_label": "TRACKED (handles its own versioning)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": "handles its own versioning",
+      "own_ci": "ODBCScanner.yml",
+      "expected_commit": "ef4382fbfcb238e3012373384ae4e1953f3736a3",
+      "found_commit": "7acc662afe16f43717de3b7856dc1c8be7ef93b3",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:ef4382fbfc, found:7acc662afe)",
+      "commits_behind": 5,
+      "patch_failure_open": false
+    },
+    {
+      "name": "postgres_scanner",
+      "git_url": "https://github.com/duckdb/duckdb-postgres",
+      "repo_path": "duckdb/duckdb-postgres",
+      "cmake_filename": "postgres_scanner.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 2314924bc6 (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "8b9d0bbe8de4c57fb90d9e2530f9ce39f8c4baf3",
+      "found_commit": "2314924bc61a5a358fa93f8ccd6077be26ed3f76",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:8b9d0bbe8d, found:2314924bc6)",
+      "commits_behind": 39,
+      "patch_failure_open": false
+    },
+    {
+      "name": "quack",
+      "git_url": "https://github.com/duckdb/duckdb-quack",
+      "repo_path": "duckdb/duckdb-quack",
+      "cmake_filename": "quack.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 3e447cab6d (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "3bc63c01f80a13d57ca02a721dd13908c1d934c1",
+      "found_commit": "3e447cab6d1a4b29057f7dcb9e78517e5356e427",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:3bc63c01f8, found:3e447cab6d)",
+      "commits_behind": 4,
+      "patch_failure_open": false
+    },
+    {
+      "name": "sirius",
+      "git_url": "https://github.com/sirius-db/sirius",
+      "repo_path": "sirius-db/sirius",
+      "cmake_filename": "sirius.cmake",
+      "external": false,
+      "action": "none",
+      "action_label": "NONE",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "e6a43ebcde9d04524a80aa059e06727c03da578d",
+      "found_commit": "b94cba193bc6d85047ea6d82b54d207e808d6df7",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:e6a43ebcde, found:b94cba193b)",
+      "commits_behind": 296,
+      "patch_failure_open": false
+    },
+    {
+      "name": "spatial",
+      "git_url": "https://github.com/duckdb/duckdb-spatial",
+      "repo_path": "duckdb/duckdb-spatial",
+      "cmake_filename": "spatial.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 6a4dac1c15 (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "37bff11aea111375eca0acad7b37a7ac41896af9",
+      "found_commit": "6a4dac1c154d71e0e6f02f3ac687baf87e808e79",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:37bff11aea, found:6a4dac1c15)",
+      "commits_behind": 19,
+      "patch_failure_open": false
+    },
+    {
+      "name": "sqlite_scanner",
+      "git_url": "https://github.com/duckdb/duckdb-sqlite",
+      "repo_path": "duckdb/duckdb-sqlite",
+      "cmake_filename": "sqlite_scanner.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO 91f0d25494 (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "ce0987fda4f6393231c6783ee32f72ab873a6d3e",
+      "found_commit": "91f0d25494d16408baa74dcd3b2b9389ac1beff9",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:ce0987fda4, found:91f0d25494)",
+      "commits_behind": 10,
+      "patch_failure_open": false
+    },
+    {
+      "name": "sqlsmith",
+      "git_url": "https://github.com/duckdb/duckdb-sqlsmith",
+      "repo_path": "duckdb/duckdb-sqlsmith",
+      "cmake_filename": "sqlsmith.cmake",
+      "external": false,
+      "action": "none",
+      "action_label": "NONE",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "00c4e5796c4e3e1f98ff4adec55d87326d2d2f3c",
+      "found_commit": "2dd9ca33dbe37a889870c44cc60c2591db2fce4f",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:00c4e5796c, found:2dd9ca33db)",
+      "commits_behind": 6,
+      "patch_failure_open": false
+    },
+    {
+      "name": "test_utils",
+      "git_url": "https://github.com/duckdb/bwc-test-utils",
+      "repo_path": "duckdb/bwc-test-utils",
+      "cmake_filename": "test-utils.cmake",
+      "external": false,
+      "action": "skip",
+      "action_label": "SKIPPED (external maintainer (bwc-test-utils))",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": "external maintainer (bwc-test-utils)",
+      "own_ci": null,
+      "expected_commit": "2669706d3384ddc2e44d9972728378c8a1afe33c",
+      "found_commit": "eb6f1b69afa08e0062cccac2aae7369062a221a5",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:2669706d33, found:eb6f1b69af)",
+      "commits_behind": 1,
+      "patch_failure_open": false
+    },
+    {
+      "name": "unity_catalog",
+      "git_url": "https://github.com/duckdb/unity_catalog",
+      "repo_path": "duckdb/unity_catalog",
+      "cmake_filename": "unity_catalog.cmake",
+      "external": false,
+      "action": "bump",
+      "action_label": "BUMP (IN DUCKDB) TO ea7a71949a (no patches)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "261d2e00aeaa5ffbc961bd7050244df67793ddf5",
+      "found_commit": "ea7a71949aacc1d5d701205ac82ae785449f62e5",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:261d2e00ae, found:ea7a71949a)",
+      "commits_behind": 2,
+      "patch_failure_open": false
+    },
+    {
+      "name": "vortex",
+      "git_url": "https://github.com/vortex-data/duckdb-vortex",
+      "repo_path": "vortex-data/duckdb-vortex",
+      "cmake_filename": "vortex.cmake",
+      "external": true,
+      "action": "skip",
+      "action_label": "TRACKED (external team maintains, duckdb builds and serves)",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": "external team maintains, duckdb builds and serves",
+      "own_ci": null,
+      "expected_commit": "89091fc7dfa8b5e924b2596be65e2a91d6778ef5",
+      "found_commit": "05d3c671db689bcdff97e0b0f94a281618187f25",
+      "target_branch": "v2.0-cyanoptera",
+      "has_patches": true,
+      "patches_to_remove": [],
+      "patches_remaining": [
+        "0002-pin-clang-devel-and-skip-module-scan.patch",
+        "pass-variable-through-cmake-not-make.patch"
+      ],
+      "patch_verdicts": [
+        [
+          "0002-pin-clang-devel-and-skip-module-scan.patch",
+          "needed",
+          "applies cleanly"
+        ],
+        [
+          "pass-variable-through-cmake-not-make.patch",
+          "needed",
+          "applies cleanly"
+        ]
+      ],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": true,
+      "no_bump_required": false,
+      "description": "commit mismatched (expected:89091fc7df, found:05d3c671db)",
+      "commits_behind": 2,
+      "patch_failure_open": false
+    },
+    {
+      "name": "vss",
+      "git_url": "https://github.com/duckdb/duckdb-vss",
+      "repo_path": "duckdb/duckdb-vss",
+      "cmake_filename": "vss.cmake",
+      "external": false,
+      "action": "none",
+      "action_label": "NONE",
+      "held": null,
+      "held_any_tip": false,
+      "skipped": null,
+      "own_ci": null,
+      "expected_commit": "3685131eacaf0d467d430be5c4e5e7d1d483437a",
+      "found_commit": "0583923f6e549634eb657e007bf9f3b23ec3e2f3",
+      "target_branch": "main",
+      "has_patches": false,
+      "patches_to_remove": [],
+      "patches_remaining": [],
+      "patch_verdicts": [],
+      "patches_blocked": false,
+      "patch_check_error": null,
+      "patch_conflict": null,
+      "is_behind": false,
+      "no_bump_required": true,
+      "description": "commit mismatched, but no bump required (expected:3685131eac, found:0583923f6e)",
+      "commits_behind": 8,
+      "patch_failure_open": false
+    }
+  ],
+  "summary": {
+    "generated_at": "2026-12-24T09:11:37Z",
+    "counts": {
+      "pin": {
+        "Behind": 16,
+        "Held": 1,
+        "Up to date": 8,
+        "Skipped": 1
+      },
+      "patches": {
+        "Broken": 1,
+        "Carried": 7,
+        "None": 17
+      }
+    },
+    "history": [
+      {
+        "day": "2026-11-13",
+        "counts": {
+          "pin": {
+            "Behind": 5,
+            "Held": 1,
+            "Up to date": 19,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 4,
+            "Carried": 6,
+            "None": 15
+          }
+        },
+        "broken": [
+          "avro",
+          "aws",
+          "fts"
+        ],
+        "behind": [
+          "avro",
+          "fts",
+          "spatial"
+        ],
+        "states": {
+          "aws": "B",
+          "httpfs": "K",
+          "iceberg": "K",
+          "spatial": "H",
+          "azure": "K",
+          "delta": "K",
+          "avro": "B",
+          "fts": "B",
+          "inet": "P",
+          "excel": "K",
+          "glue": "K",
+          "encodings": "K",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "K",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-17",
+        "counts": {
+          "pin": {
+            "Behind": 5,
+            "Held": 1,
+            "Up to date": 19,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 8,
+            "None": 16
+          }
+        },
+        "broken": [],
+        "behind": [
+          "fts",
+          "quack",
+          "spatial"
+        ],
+        "states": {
+          "iceberg": "K",
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "inet": "P",
+          "fts": "H",
+          "avro": "K",
+          "excel": "K",
+          "glue": "K",
+          "encodings": "K",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-18",
+        "counts": {
+          "pin": {
+            "Behind": 4,
+            "Held": 1,
+            "Up to date": 20,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "fts",
+          "glue",
+          "spatial"
+        ],
+        "states": {
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "iceberg": "K",
+          "inet": "P",
+          "fts": "H",
+          "glue": "H",
+          "avro": "K",
+          "excel": "K",
+          "encodings": "K",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "K",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-19",
+        "counts": {
+          "pin": {
+            "Behind": 5,
+            "Held": 1,
+            "Up to date": 19,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "fts",
+          "glue",
+          "spatial"
+        ],
+        "states": {
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "iceberg": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "K",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "K",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-20",
+        "counts": {
+          "pin": {
+            "Behind": 6,
+            "Held": 1,
+            "Up to date": 18,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "fts",
+          "glue",
+          "spatial"
+        ],
+        "states": {
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "iceberg": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "K",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "K",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-21",
+        "counts": {
+          "pin": {
+            "Behind": 6,
+            "Held": 1,
+            "Up to date": 18,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "fts",
+          "glue",
+          "spatial"
+        ],
+        "states": {
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "iceberg": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "K",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "K",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-22",
+        "counts": {
+          "pin": {
+            "Behind": 6,
+            "Held": 1,
+            "Up to date": 18,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "fts",
+          "glue",
+          "spatial"
+        ],
+        "states": {
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "iceberg": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "K",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "K",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-23",
+        "counts": {
+          "pin": {
+            "Behind": 8,
+            "Held": 1,
+            "Up to date": 16,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "encodings",
+          "fts",
+          "glue",
+          "quack",
+          "spatial"
+        ],
+        "states": {
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "iceberg": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "H",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-11-24",
+        "counts": {
+          "pin": {
+            "Behind": 8,
+            "Held": 1,
+            "Up to date": 16,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "encodings",
+          "fts",
+          "glue",
+          "quack",
+          "spatial"
+        ],
+        "states": {
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "httpfs": "K",
+          "iceberg": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "H",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-12-10",
+        "counts": {
+          "pin": {
+            "Behind": 10,
+            "Held": 1,
+            "Up to date": 14,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 6,
+            "None": 18
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "encodings",
+          "fts",
+          "glue",
+          "httpfs",
+          "iceberg",
+          "quack",
+          "spatial"
+        ],
+        "states": {
+          "httpfs": "H",
+          "iceberg": "H",
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "H",
+          "legacy_parser": "K",
+          "mysql_scanner": "K",
+          "postgres_scanner": "K",
+          "sirius": "K",
+          "sqlite_scanner": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-12-16",
+        "counts": {
+          "pin": {
+            "Behind": 13,
+            "Held": 1,
+            "Up to date": 11,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 2,
+            "Carried": 6,
+            "None": 17
+          }
+        },
+        "broken": [
+          "httpfs"
+        ],
+        "behind": [
+          "avro",
+          "encodings",
+          "fts",
+          "glue",
+          "httpfs",
+          "iceberg",
+          "mysql_scanner",
+          "postgres_scanner",
+          "quack",
+          "spatial",
+          "sqlite_scanner"
+        ],
+        "states": {
+          "httpfs": "B",
+          "iceberg": "H",
+          "spatial": "H",
+          "aws": "K",
+          "azure": "K",
+          "delta": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "H",
+          "mysql_scanner": "H",
+          "postgres_scanner": "H",
+          "sqlite_scanner": "H",
+          "legacy_parser": "K",
+          "sirius": "K",
+          "unity_catalog": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-12-17",
+        "counts": {
+          "pin": {
+            "Behind": 15,
+            "Held": 1,
+            "Up to date": 9,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 2,
+            "Carried": 6,
+            "None": 17
+          }
+        },
+        "broken": [
+          "httpfs"
+        ],
+        "behind": [
+          "avro",
+          "azure",
+          "encodings",
+          "fts",
+          "glue",
+          "httpfs",
+          "iceberg",
+          "mysql_scanner",
+          "postgres_scanner",
+          "quack",
+          "spatial",
+          "sqlite_scanner",
+          "unity_catalog"
+        ],
+        "states": {
+          "httpfs": "B",
+          "azure": "H",
+          "iceberg": "H",
+          "spatial": "H",
+          "aws": "K",
+          "delta": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "H",
+          "mysql_scanner": "H",
+          "postgres_scanner": "H",
+          "sqlite_scanner": "H",
+          "unity_catalog": "H",
+          "legacy_parser": "K",
+          "sirius": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-12-22",
+        "counts": {
+          "pin": {
+            "Behind": 16,
+            "Held": 1,
+            "Up to date": 8,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 2,
+            "Carried": 6,
+            "None": 17
+          }
+        },
+        "broken": [
+          "httpfs"
+        ],
+        "behind": [
+          "avro",
+          "azure",
+          "delta",
+          "encodings",
+          "fts",
+          "glue",
+          "httpfs",
+          "iceberg",
+          "mysql_scanner",
+          "postgres_scanner",
+          "quack",
+          "spatial",
+          "sqlite_scanner",
+          "unity_catalog"
+        ],
+        "states": {
+          "httpfs": "B",
+          "azure": "H",
+          "delta": "H",
+          "iceberg": "H",
+          "spatial": "H",
+          "aws": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "H",
+          "mysql_scanner": "H",
+          "postgres_scanner": "H",
+          "sqlite_scanner": "H",
+          "unity_catalog": "H",
+          "legacy_parser": "K",
+          "sirius": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      },
+      {
+        "day": "2026-12-24",
+        "counts": {
+          "pin": {
+            "Behind": 16,
+            "Held": 1,
+            "Up to date": 8,
+            "Skipped": 1
+          },
+          "patches": {
+            "Broken": 1,
+            "Carried": 7,
+            "None": 17
+          }
+        },
+        "broken": [],
+        "behind": [
+          "avro",
+          "azure",
+          "delta",
+          "encodings",
+          "fts",
+          "glue",
+          "httpfs",
+          "iceberg",
+          "mysql_scanner",
+          "postgres_scanner",
+          "quack",
+          "spatial",
+          "sqlite_scanner",
+          "unity_catalog"
+        ],
+        "states": {
+          "httpfs": "H",
+          "azure": "H",
+          "delta": "H",
+          "iceberg": "H",
+          "spatial": "H",
+          "aws": "K",
+          "inet": "P",
+          "avro": "H",
+          "fts": "H",
+          "glue": "H",
+          "excel": "K",
+          "encodings": "H",
+          "mysql_scanner": "H",
+          "postgres_scanner": "H",
+          "sqlite_scanner": "H",
+          "unity_catalog": "H",
+          "legacy_parser": "K",
+          "sirius": "K",
+          "vss": "K",
+          "quack": "H",
+          "sqlsmith": "K",
+          "ducklake": "-",
+          "vortex": "-",
+          "lance": "-",
+          "odbc_scanner": "-",
+          "test_utils": "-"
+        }
+      }
+    ],
+    "moves": {
+      "items": [
+        {
+          "id": "0:Fix CI on bump PR #30759 (Summary)",
+          "rank": 0,
+          "verb": "Fix CI on bump PR #30759 (Summary)",
+          "who": null,
+          "why": "httpfs",
+          "ext": null,
+          "href": "https://github.com/duckdb/duckdb/actions/runs/51447821919/job/159070695530"
+        },
+        {
+          "id": "0:Open the run log for patch",
+          "rank": 0,
+          "verb": "Open the run log for patch",
+          "who": null,
+          "why": "the bot's patch step failed in the last bump run",
+          "ext": null,
+          "href": "https://github.com/duckdblabs/duckdb-automations/actions/runs/42798125075"
+        },
+        {
+          "id": "5:Drop 1 patch from excel on the next bump",
+          "rank": 5,
+          "verb": "Drop 1 patch from excel on the next bump",
+          "who": null,
+          "why": "landed upstream",
+          "ext": "excel",
+          "href": null
+        }
+      ],
+      "bot_will": [
+        "avro",
+        "azure",
+        "delta",
+        "encodings",
+        "fts",
+        "glue",
+        "iceberg",
+        "mysql_scanner",
+        "postgres_scanner",
+        "quack",
+        "spatial",
+        "sqlite_scanner",
+        "unity_catalog"
+      ]
+    },
+    "after_release": [
+      {
+        "name": "ducklake",
+        "why": "handles its own versioning",
+        "pin_tip": "pin 08089b16dc, tip a9241878e5",
+        "maintainer": null
+      },
+      {
+        "name": "inet",
+        "why": "rewritten on the C API; duckdb can't build or statically link it in tree",
+        "pin_tip": "pin fe7f60bb60, tip ac0286a474",
+        "maintainer": null
+      },
+      {
+        "name": "lance",
+        "why": "external team maintains, duckdb builds and serves",
+        "pin_tip": "pin 86118537da, tip 161d390903",
+        "maintainer": null
+      },
+      {
+        "name": "odbc_scanner",
+        "why": "handles its own versioning",
+        "pin_tip": "pin ef4382fbfc, tip 7acc662afe",
+        "maintainer": null
+      },
+      {
+        "name": "test_utils",
+        "why": "external maintainer (bwc-test-utils)",
+        "pin_tip": "pin 2669706d33, tip eb6f1b69af",
+        "maintainer": null
+      },
+      {
+        "name": "vortex",
+        "why": "external team maintains, duckdb builds and serves",
+        "pin_tip": "pin 89091fc7df, tip 05d3c671db",
+        "maintainer": null
+      }
+    ],
+    "run_url": "https://github.com/duckdblabs/duckdb-automations/actions/runs/51552370532"
+  }
+}
